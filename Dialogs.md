@@ -11,7 +11,13 @@ The `next` field is optional. If it is not found, then the dialogue will end.
 ### API
 Suppose the file is saved as a `Dialogs/1.json`. To show it to the player, you need to write the command:
 ```GDScript
-DIALOG.show(1)
+DIALOG.show("res://Dialogs/1.json")
+```
+Or
+```GDScript
+# Don't forget to select the file
+export (String, FILE, "*.json") var path
+DIALOG.show(path)
 ```
 The second call option allows you to call a method on a specific object after the end of the dialog
 ```GDScript
@@ -20,7 +26,7 @@ The second call option allows you to call a method on a specific object after th
 func myfunc(arg) -> void:
     pass
 
-DIALOG.show(1, "/root/Control", "myfunc", "value")
+DIALOG.show(path, "/root/Control", "myfunc", "value")
 ```
 ### Localization
 You can use `id` from the `strings.csv` file so that the dialog displays correctly in different languages.
