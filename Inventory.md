@@ -1,4 +1,8 @@
 The inventory system consists of 2 components. The first stores the available objects in itself, is able to save and load them. The second object deals with the display of objects on the screen.
+## Currently available object types:
+* key
+
+## API
 
 ### Loading Saved Data
 ```GDScript
