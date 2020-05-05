@@ -5,7 +5,7 @@
 2. Translucent layer above the map
 3. Trees
 4. Player
-5. Crossings between buildings
+5. Crossings between buildings, parts of buildings above the player
 6. Buttons for activating a dialog, calling up functions
 7. Pause button, joystick
 8. Pause window, UI
