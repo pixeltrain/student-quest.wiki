@@ -2,7 +2,7 @@
 
 0. Background, sprites under the map
 1. Tilemap
-2. Layer above the map
+2. Layer above the map, NPC
 3. Another layer, trees
 4. Player
 5. Crossings between buildings, parts of buildings above the player
