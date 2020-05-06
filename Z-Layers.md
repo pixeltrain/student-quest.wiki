@@ -2,10 +2,10 @@
 
 0. Background, sprites under the map
 1. Tilemap
-2. Layer above the map, NPC
+2. Layer above the map
 3. Another layer
 4. Player
-5. Crossings between buildings, parts of buildings above the player, trees
+5. Crossings between buildings, parts of buildings above the player, trees, NPC
 6. Buttons for activating a dialog, calling up functions
 7. Pause button, joystick
 8. Pause window, UI
