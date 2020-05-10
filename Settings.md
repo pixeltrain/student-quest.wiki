@@ -7,7 +7,7 @@ All settings are processed by the `GLOBAL` script. When the game starts, it read
 * Vertical sync
 * Selected language
 * The largest number of saved game
-* The path to the player (not saved)
+* The path to the player *(not saved)*
 
 ### Save
 In order to save the settings, you can call the `write_settings` method:
