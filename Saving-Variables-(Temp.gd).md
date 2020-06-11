@@ -15,4 +15,3 @@ TEMP.remove_key("mykey")
 * `player_pos_id` - used by character
 * `player_pos_x` - used by character
 * `player_pos_y` - used by character
-* `facility` - string with faculty number from 0 to 2. First saved when choosing a faculty.
