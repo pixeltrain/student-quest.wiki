@@ -11,6 +11,6 @@ In the `data.json` file there is a path to the scene, as well as copies of inven
 ### data.json example
 ```JSON
 {
-    "inventory":{}, "scene":"res://path/to/scene.tscn", "temp":{}
+    "scene":"res://path/to/scene.tscn", "temp":{}
 }
 ```
