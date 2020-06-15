@@ -29,4 +29,4 @@ func myfunc(arg) -> void:
 DIALOG.show(path, get_path(), "myfunc", "value")
 ```
 ### Localization
-You can use `id` from the `strings.csv` file so that the dialog displays correctly in different languages.
+You can use `id` from the `*.csv` file so that the dialog displays correctly in different languages.
