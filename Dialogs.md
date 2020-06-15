@@ -26,7 +26,7 @@ The second call option allows you to call a method on a specific object after th
 func myfunc(arg) -> void:
     pass
 
-DIALOG.show(path, "/root/Control", "myfunc", "value")
+DIALOG.show(path, get_path(), "myfunc", "value")
 ```
 ### Localization
 You can use `id` from the `strings.csv` file so that the dialog displays correctly in different languages.
