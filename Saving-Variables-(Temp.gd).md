@@ -11,7 +11,11 @@ TEMP.save("mykey", value)
 value = TEMP.get("mykey")
 TEMP.remove_key("mykey")
 ```
-## Existing keys:
-* `player_pos_id` - used by character
-* `player_pos_x` - used by character
-* `player_pos_y` - used by character
+## Player position:
+If player.restore_position is true, then player will save position to `TEMP` when next scene is loading. 
+```JSON
+"res://path/to/scene.tscn": {
+    "player_pos_x": 123.0,
+    "player_pos_y": 234.0
+}
+```
