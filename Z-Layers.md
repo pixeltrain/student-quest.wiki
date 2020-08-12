@@ -1,5 +1,5 @@
 ## List of layers that are used in the game:
-
+The system is not applied everywhere, these are only general recommendations.
 0. Background, sprites under the map
 1. Tilemap
 2. Layer above the map
