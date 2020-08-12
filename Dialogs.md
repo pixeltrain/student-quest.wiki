@@ -29,4 +29,11 @@ func myfunc(arg) -> void:
 DIALOG.show(path, get_path(), "myfunc", "value")
 ```
 ### Localization
-You can use `id` from the `*.csv` file so that the dialog displays correctly in different languages.
+You can use `id` from the `*.csv` file so that the dialog displays correctly in different languages. Typically, a line of dialogue is written like this:
+```
+D_<SUBCHAPTER NAME>_<DIALOG_NAME>_<LINE NUMBER>
+```
+For example:
+```
+D_BEGINNING_SINGER_1
+```
