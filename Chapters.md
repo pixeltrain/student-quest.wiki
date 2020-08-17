@@ -12,4 +12,4 @@
 | Index | Subchapter name | First scene      | Description                                   |
 | ----- | --------------- | ---------------- | --------------------------------------------- |
 | 5     | New beginning   | 1 - 0.Menu       | Shortened version of the start of the game    |
-| 6     | Celebration     | 2 - 1.Date       | New version of the holiday                    |
+| 6     | Celebration     | 2 - 1.Intro      | New version of the holiday                    |
