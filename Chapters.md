@@ -6,10 +6,10 @@
 | 2     | First day       | 2 - 1.Date       | First day events                              |
 | 3     | Usual life      | 3 - 1.Date       | Start of studies, holiday, everyday life      |
 | 4     | Parting         | 4 - 1.Date       | Parting with a girlfriend, journey, first jump |
-| 5     | New beginning   | 5 - 1.Fireworks  | Shortened version of the start of the game    |
 
 # Chapter 2
 ## Secret friends
 | Index | Subchapter name | First scene      | Description                                   |
 | ----- | --------------- | ---------------- | --------------------------------------------- |
+| 5     | New beginning   | 5 - 1.Fireworks  | Shortened version of the start of the game    |
 | 6     | Celebration     | 1 - 1.Date       | New version of the holiday                    |
