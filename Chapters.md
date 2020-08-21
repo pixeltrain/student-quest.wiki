@@ -13,3 +13,4 @@
 | ----- | --------------- | ---------------- | --------------------------------------------- |
 | 5     | New beginning   | 1 - 0.Menu       | Shortened version of the start of the game    |
 | 6     | Celebration     | 2 - 1.Intro      | New version of the holiday                    |
+| 7     | Disappearance   | 3 - 1.Street     | The disappearance of a girlfriend             |
