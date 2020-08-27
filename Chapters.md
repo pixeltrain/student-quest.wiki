@@ -19,4 +19,6 @@
 ## Ray of hope
 | Index | Subchapter name | First scene      | Description                                   |
 | ----- | --------------- | ---------------- | --------------------------------------------- |
-| 8     | Secret Society  | 1 - 1.House      | Creation of a secret society                  |
+| 8     | Secret Society  | 1 - 1.House      | Meeting with a secret society                 |
+| 9     | Despair         | 2 - 1.Street     | The village                                   |
+| 10    | Hope            | 3 - 1.Field      | The final                                      |
