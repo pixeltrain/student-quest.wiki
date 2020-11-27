@@ -1,10 +1,10 @@
 The game has a dialogue system. Each dialogue should be written in json format and saved in the `Dialogs` folder.
 ### File structure
 ```JSON
-{
-    "0": {"name": "Somebody",     "text": "You're breathtaking!",    "next":"1"},
-    "1": {"name": "Someone else", "text": "You're all breathtaking!"}
-}
+[
+    {"name": "Somebody",     "text": "You're breathtaking!"},
+    {"name": "Someone else", "text": "You're all breathtaking!"}
+]
 ```
 The `next` field is optional. If it is not found, then the dialogue will end.
 
