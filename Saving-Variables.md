@@ -1,9 +1,9 @@
 The `storage.gd` script can be used to save variables globally. The storage is cleared when you exit the game.
 ## Available methods:
-* `is_saved(key)` - check if there is a key
+* `bool is_saved(key)` - check if there is a key
 * `get(key)` - get value by key
-* `save(key, value)` - save value
-* `remove_key(key)` - delete key
+* `void save(key, value)` - save value
+* `void remove_key(key)` - delete key
 ## Example:
 ```GDScript
 STORAGE.save("mykey", value)
