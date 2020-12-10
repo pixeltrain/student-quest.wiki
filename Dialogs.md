@@ -6,7 +6,6 @@ The game has a dialogue system. Each dialogue should be written in json format a
     {"name": "Someone else", "text": "You're all breathtaking!"}
 ]
 ```
-The `next` field is optional. If it is not found, then the dialogue will end.
 
 ### API
 Suppose the file is saved as a `Dialogs/1.json`. To show it to the player, you need to write the command:
@@ -31,7 +30,7 @@ DIALOG.show(path, get_path(), "myfunc", "value")
 ### Localization
 You can use `id` from the `*.csv` file so that the dialog displays correctly in different languages. Typically, a line of dialogue is written like this:
 ```
-D_<SUBCHAPTER NAME>_<DIALOG_NAME>_<LINE NUMBER>
+D_<SUBCHAPTER_NAME>_<DIALOG_NAME>_<LINE_NUMBER>
 ```
 For example:
 ```
