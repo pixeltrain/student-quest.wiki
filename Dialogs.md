@@ -20,8 +20,6 @@ DIALOG.show(path)
 ```
 The second call option allows you to call a method on a specific object after the end of the dialog
 ```GDScript
-# Script is attached to /root/Control node
-
 func myfunc(arg) -> void:
     pass
 
