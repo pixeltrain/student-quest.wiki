@@ -16,7 +16,9 @@ Or
 ```GDScript
 # Don't forget to select the file
 export (String, FILE, "*.json") var path
-DIALOG.show(path)
+
+var _ready() -> void:
+    DIALOG.show(path)
 ```
 The second call option allows you to call a method on a specific object after the end of the dialog
 ```GDScript
@@ -34,3 +36,6 @@ For example:
 ```
 D_BEGINNING_SINGER_1
 ```
+
+### Ready-to-use scripts
+The game has a `DialogLoader` class for calling a dialog when loading a scene. It allows you to configure many parameters. In addition, the game has two triggers that can show a dialog when activated. One of them requires confirmation, the other does not.
